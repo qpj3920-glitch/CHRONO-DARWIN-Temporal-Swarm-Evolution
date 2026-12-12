@@ -294,6 +294,7 @@ export default function LiveRun() {
             disabled={!ready || hud.complete}
           >
             {playing ? <PauseIcon size={13} /> : <PlayIcon size={13} />}
+            <span className={styles.iconLabel}>{playing ? "Pause" : "Play"}</span>
           </button>
           <button
             type="button"
