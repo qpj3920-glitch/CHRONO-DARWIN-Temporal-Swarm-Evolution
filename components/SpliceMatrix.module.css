@@ -271,7 +271,7 @@
 .filter[aria-pressed="true"] {
   color: var(--fg);
   border-color: color-mix(in srgb, var(--gene, var(--accent)) 45%, transparent);
-  background: transform;
+  background: color-mix(in srgb, var(--gene, var(--accent)) 9%, transparent);
 }
 .filter i {
   width: 4px;
