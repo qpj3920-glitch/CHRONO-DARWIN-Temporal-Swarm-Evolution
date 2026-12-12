@@ -524,8 +524,8 @@
     border-top: 1px solid var(--line);
   }
   .grid {
-    grid-template-columns: repeat(10, minmax(0, 1fr));
-    gap: 3px;
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    gap: 4px;
     padding: 10px;
   }
   .matrixHead {
@@ -551,13 +551,13 @@
 
 @media (max-width: 380px) {
   .grid {
-    grid-template-columns: repeat(8, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
   }
   .tile {
     padding: 3px;
   }
   .tilePrefix,
   .tileNum {
-    font-size: 6px;
+    font-size: 7px;
   }
 }
